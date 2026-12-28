@@ -14,6 +14,7 @@
 
 **stablyai/orca** [![stars](https://img.shields.io/github/stars/stablyai/orca?style=flat&label=stars&color=0a66b7)](https://github.com/stablyai/orca)
 
+- Hold-to-dictate keeps recording when the answer card scrolls on mobile ([#87703](https://github.com/stablyai/orca/pull/87703))
 - Reading a chat on one phone clears its notifications on every device ([#88632](https://github.com/stablyai/orca/pull/88632))
 - Show the live dictation preview in mobile answer fields ([#87705](https://github.com/stablyai/orca/pull/87705))
 - Telegram status messages no longer make a sound ([#85377](https://github.com/stablyai/orca/pull/85377), co-author)
